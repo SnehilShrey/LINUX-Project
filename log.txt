@@ -1,0 +1,7 @@
+HISTORY (LAST 5 COMMANDS)
+
+  176  cat profile.txt
+  177  nano commands.txt
+  178  cat commands.txt
+  179  nano profile.txt
+  180  cat profile.txt

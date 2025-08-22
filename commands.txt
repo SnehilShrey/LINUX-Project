@@ -1,0 +1,7 @@
+FAVOURITE COMMANDS
+
+1.) ls - list files
+2.) pwd - show the current directory
+3.) cat - read file
+4.) nano - edit file
+5.) zip - compress files

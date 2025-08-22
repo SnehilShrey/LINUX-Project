@@ -1,0 +1,41 @@
+ __  __         _     ___ _   _ _   ___  __  _____         _     
+|  \/  |_   _  | |   |_ _| \ | | | | \ \/ / |_   _|__  ___| |__  
+| |\/| | | | | | |    | ||  \| | | | |\  /    | |/ _ \/ __| '_ \ 
+| |  | | |_| | | |___ | || |\  | |_| |/  \    | |  __/ (__| | | |
+|_|  |_|\__, | |_____|___|_| \_|\___//_/\_\   |_|\___|\___|_| |_|
+        |___/                                                    
+ ____  _                  
+|  _ \(_) __ _ _ __ _   _ 
+| | | | |/ _` | '__| | | |
+| |_| | | (_| | |  | |_| |
+|____/|_|\__,_|_|   \__, |
+                    |___/ 
+
+PROFILE
+
+Name = Snehil Shrey
+Roll No. = 2102160310039
+
+= = = = = = = = = =
+
+FAVOURITE COMMANDS
+
+1.) ls - list files
+2.) pwd - show the current directory
+3.) cat - read file
+4.) nano - edit file
+5.) zip - compress files
+
+= = = = = = = = = =
+
+HISTORY (LAST 5 COMMANDS)
+
+  176  cat profile.txt
+  177  nano commands.txt
+  178  cat commands.txt
+  179  nano profile.txt
+  180  cat profile.txt
+
+= = = = = = = = = = 
+
+Quote : "Keep Learning, Keep Growing!"
